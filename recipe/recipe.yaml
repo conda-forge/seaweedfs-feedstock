@@ -1,6 +1,6 @@
 context:
   name: seaweedfs
-  version: "4.59"
+  version: "4.60"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   - url: https://github.com/${{ name }}/${{ name }}/archive/refs/tags/${{ version }}.tar.gz
-    sha256: 4d822154500c2cea95d2a8289e18bba8470e0cb1f8b5b8f698976e0e3a18dfea
+    sha256: d63abfcf439d0543d7abe89304bac80cfd636a1c94b032b1d632edbd325430bb
     target_directory: src
   - url: https://gitlab.com/cznic/mathutil/-/raw/master/LICENSE
     sha256: bfa9bf72a72ca009fd62a8f84fca3dca67e51d93af96352723646599898b6cf5
